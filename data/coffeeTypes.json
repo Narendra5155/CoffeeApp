@@ -1,0 +1,14 @@
+[
+    { "name": "All Coffee", "selected": true },
+    { "name": "Espresso", "selected": false },
+    { "name": "Americano", "selected": false },
+    { "name": "Latte", "selected": false },
+    { "name": "Cappuccino", "selected": false },
+    { "name": "Macchiato", "selected": false },
+    { "name": "Mocha", "selected": false },
+    { "name": "Flat White", "selected": false },
+    { "name": "Cold Brew", "selected": false },
+    { "name": "Frappuccino", "selected": false },
+    { "name": "Turkish Coffee", "selected": false }
+  ]
+  
